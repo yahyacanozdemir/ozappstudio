@@ -64,6 +64,40 @@ export const oneTapJumpConfig: ShowcaseConfig = {
   ],
 };
 
+export const typeToBoomConfig: ShowcaseConfig = {
+  id: "typetoboom",
+  prefix: "typetoboom",
+  letters: "TYPE TO|BOOM",
+  icon: "/typetoboom/icon.png",
+  introPhone: "/typetoboom/raw/1.png",
+  featureImages: [
+    "/typetoboom/raw/2.png",
+    "/typetoboom/raw/3.png",
+    "/typetoboom/raw/5.png",
+    "/typetoboom/raw/4.png",
+  ],
+  gallery: [
+    "/typetoboom/screen-1.png",
+    "/typetoboom/screen-2.png",
+    "/typetoboom/screen-3.png",
+    "/typetoboom/screen-4.png",
+    "/typetoboom/screen-5.png",
+    "/typetoboom/screen-6.png",
+    "/typetoboom/screen-7.png",
+    "/typetoboom/screen-8.png",
+  ],
+  keywords: [
+    "word game", "type", "crack", "boom", "puzzle", "anagram",
+    "neon", "endless", "combo", "haptics", "daily streak", "leaderboard",
+  ],
+  stats: [
+    { v: 250, s: "", labelKey: "typetoboom.stat1" },
+    { v: 8, s: "", labelKey: "typetoboom.stat2" },
+    { v: 2, s: "", labelKey: "typetoboom.stat3" },
+    { v: 15, s: "", labelKey: "typetoboom.stat4" },
+  ],
+};
+
 export const safeotoConfig: ShowcaseConfig = {
   id: "safeoto",
   prefix: "safeoto",

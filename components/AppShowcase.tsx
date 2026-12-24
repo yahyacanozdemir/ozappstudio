@@ -11,7 +11,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 export interface ShowcaseConfig {
   id: string;
-  prefix: "holes" | "safeoto" | "onetapjump";
+  prefix: "holes" | "safeoto" | "onetapjump" | "typetoboom";
   /** Pinli girişte harf harf açılan isim. "|" satır sonu demek (ör. "ONE TAP|JUMP"). */
   letters: string;
   icon: string;

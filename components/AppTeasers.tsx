@@ -38,6 +38,16 @@ const TEASERS: Teaser[] = [
     badgeKey: "onetapjump.status",
   },
   {
+    href: "/apps/typetoboom/",
+    storeUrl: "https://apps.apple.com/tr/developer/yahya-can-ozdemir/id1895136077",
+    icon: "/typetoboom/icon.png",
+    visual: "/typetoboom/screen-2.png",
+    name: "Type to Boom",
+    taglineKey: "typetoboom.tagline",
+    lineKey: "teaser.typetoboom.line",
+    badgeKey: "typetoboom.status",
+  },
+  {
     href: "/apps/safeoto/",
     storeUrl: "https://apps.apple.com/tr/app/safe-oto/id6763045878",
     icon: "/safeoto/icon.jpg",

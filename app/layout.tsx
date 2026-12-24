@@ -18,7 +18,7 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   title: "Yozapps — Mobil Uygulama Stüdyosu",
   description:
-    "Yozapps: mobil odaklı bağımsız bir uygulama stüdyosu. Yenilikçi, Özgün, Zarif uygulamalar — Holes, One Tap Jump ve Safe Oto.",
+    "Yozapps: mobil odaklı bağımsız bir uygulama stüdyosu. Yenilikçi, Özgün, Zarif uygulamalar — Holes, One Tap Jump, Type to Boom ve Safe Oto.",
   icons: { icon: "/favicon.svg" },
 };
 

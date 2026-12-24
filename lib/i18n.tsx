@@ -46,6 +46,8 @@ const dict = {
     "teaser.holes.line": "Minimalist denge oyunu: eğ, dengede tut, kaç.",
     "teaser.onetapjump.line":
       "Tek dokunuşla dikey tırmanış: basılı tut, nişan al, zıpla.",
+    "teaser.typetoboom.line":
+      "Harfleri yaz, kelimeyi çatlat, patlat: patlamalı 3D kelime oyunu.",
     "teaser.safeoto.line":
       "Kurumsal ikinci el ilanları tek platformda: incele, karşılaştır, güvenle al.",
     "teaser.cta": "Detayları Gör",
@@ -108,6 +110,33 @@ const dict = {
     "onetapjump.stat3": "Dil",
     "onetapjump.stat4": "Çevrimdışı",
     "onetapjump.status": "App Store'da çok yakında",
+
+    "typetoboom.badge": "Üçüncü Oyunumuz",
+    "typetoboom.tagline": "Type · Crack · Boom",
+    "typetoboom.headline1": "Yaz.",
+    "typetoboom.headline2": "Çatlat.",
+    "typetoboom.headline3": "Patlat.",
+    "typetoboom.intro":
+      "Type to Boom, her doğru cevabın patladığı bir kelime oyunu: harflere bak, gizli kelimeleri bul ve klavyeden yaz. Bulduğun her kelime çatlar, parçalanır ve 3 boyutlu parçalar halinde sahneden uçar.",
+    "typetoboom.desc":
+      "İki harfli ısınma turlarıyla başlar, kelimeler uzadıkça hem bölümler zorlaşır hem patlamalar büyür. Kelimeleri art arda ve hızlı bul, komboyu büyüt; sesi ve titreşimiyle her patlamayı elinde hisset.",
+    "typetoboom.f1.title": "Her kelime bir patlama",
+    "typetoboom.f1.desc":
+      "Doğru kelimeyi yazdığın an harfler çatlar, ikiye ayrılır ve havaya uçar. Art arda buldukça kombo büyür, puanın katlanır.",
+    "typetoboom.f2.title": "Işıkları kapat, neonu aç",
+    "typetoboom.f2.desc":
+      "Neon mod sahneyi karanlığa alır: renkli spot ışıkları, parlayan harfler ve rengârenk patlamalar. Gece oyunları için birebir.",
+    "typetoboom.f3.title": "250 bölüm, 8 dil",
+    "typetoboom.f3.desc":
+      "Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, Portekizce, Rusça ve Arapça. Her dilin kendi kelimeleri, klavyesi ve ilerlemesi var; her gün bir bölüm bitir, serini koru.",
+    "typetoboom.f4.title": "Sonsuz modda dünyayla yarış",
+    "typetoboom.f4.desc":
+      "Bölüm sınırı yok, zorluk hep artıyor. En kısa sürede en çok kelimeyi bul, ülkenin bayrağıyla dünya sıralamasında yüksel.",
+    "typetoboom.stat1": "Bölüm",
+    "typetoboom.stat2": "Dil",
+    "typetoboom.stat3": "Oyun Modu",
+    "typetoboom.stat4": "Reklamsız İlk Bölüm",
+    "typetoboom.status": "App Store'da çok yakında",
 
     "safeoto.badge": "App Store'da Yayında",
     "safeoto.tagline": "Güvenli · Hızlı · Kolay",
@@ -209,6 +238,8 @@ const dict = {
     "teaser.holes.line": "A minimalist balance game: tilt, balance, escape.",
     "teaser.onetapjump.line":
       "A one-touch vertical climb: hold to aim, release to leap.",
+    "teaser.typetoboom.line":
+      "Type the letters, crack the word, boom: an explosive 3D word game.",
     "teaser.safeoto.line":
       "Corporate second-hand car listings on one platform: browse, compare, buy with confidence.",
     "teaser.cta": "View Details",
@@ -271,6 +302,33 @@ const dict = {
     "onetapjump.stat3": "Languages",
     "onetapjump.stat4": "Offline",
     "onetapjump.status": "Coming soon to the App Store",
+
+    "typetoboom.badge": "Our Third Game",
+    "typetoboom.tagline": "Type · Crack · Boom",
+    "typetoboom.headline1": "Type.",
+    "typetoboom.headline2": "Crack.",
+    "typetoboom.headline3": "Boom.",
+    "typetoboom.intro":
+      "Type to Boom is a word game where every correct answer explodes: look at the letters, find the hidden words and type them on the keyboard. Each word you find cracks, shatters and flies off the stage in 3D pieces.",
+    "typetoboom.desc":
+      "It starts with two-letter warm-ups; as the words grow longer, the levels get harder and the blasts get bigger. Find words fast and back to back to build your combo, and feel every explosion through sound and haptics.",
+    "typetoboom.f1.title": "Every word is a blast",
+    "typetoboom.f1.desc":
+      "The moment you type a correct word, its letters crack, split and blow up. Keep finding them back to back to grow your combo and multiply your score.",
+    "typetoboom.f2.title": "Lights off, neon on",
+    "typetoboom.f2.desc":
+      "Neon mode takes the stage into the dark: colorful spotlights, glowing letters and vivid explosions. Made for playing at night.",
+    "typetoboom.f3.title": "250 levels, 8 languages",
+    "typetoboom.f3.desc":
+      "English, Turkish, German, Spanish, French, Portuguese, Russian and Arabic. Each language has its own words, keyboard and progress; clear a level every day to keep your streak.",
+    "typetoboom.f4.title": "Race the world in endless mode",
+    "typetoboom.f4.desc":
+      "No level cap, and it only gets harder. Find the most words in the shortest time and climb the world ranking under your country's flag.",
+    "typetoboom.stat1": "Levels",
+    "typetoboom.stat2": "Languages",
+    "typetoboom.stat3": "Game Modes",
+    "typetoboom.stat4": "Ad-Free First Levels",
+    "typetoboom.status": "Coming soon to the App Store",
 
     "safeoto.badge": "Live on the App Store",
     "safeoto.tagline": "Safe · Fast · Easy",

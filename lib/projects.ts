@@ -15,6 +15,16 @@ export interface Project {
 export const projects: Project[] = [
   {
     year: 2026,
+    name: "Type to Boom",
+    tr: "Her doğru kelimenin patladığı 3D kelime oyunu: harfleri yaz, çatlat, patlat. 250 bölüm, 8 dil ve dünya sıralamalı sonsuz mod. App Store'da yayına hazırlanıyor.",
+    en: "A 3D word game where every correct word explodes: type, crack, boom. 250 levels, 8 languages and an endless mode with a world ranking. Preparing for its App Store release.",
+    tech: ["iOS", "Swift", "SceneKit", "Firebase"],
+    url: "/apps/typetoboom",
+    store: true,
+    flagship: true,
+  },
+  {
+    year: 2026,
     name: "One Tap Jump",
     tr: "Tek dokunuşla oynanan dikey tırmanış oyunu: basılı tut, nişan al, zıpla. 190 top stili, 20 tema ve dünya sıralaması. App Store'da yayına hazırlanıyor.",
     en: "A one-touch vertical climb: hold to aim, release to leap. 190 ball skins, 20 themes and a world leaderboard. Preparing for its App Store release.",

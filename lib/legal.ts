@@ -8,6 +8,7 @@ export const HOLES_SUPPORT_EMAIL = SUPPORT_EMAIL;
 // Politika yürürlük tarihleri (her güncellemede ilgili satırı değiştir).
 export const HOLES_POLICY_DATE = { tr: "26 Kasım 2026", en: "November 26, 2026" };
 export const ONETAPJUMP_POLICY_DATE = { tr: "26 Kasım 2026", en: "November 26, 2026" };
+export const TYPETOBOOM_POLICY_DATE = { tr: "24 Aralık 2026", en: "December 24, 2026" };
 
 export type LegalSection = { h: string; p?: string[]; li?: string[] };
 export type LegalDoc = { title: string; intro: string; sections: LegalSection[] };

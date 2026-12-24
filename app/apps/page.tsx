@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: "Uygulamalar — Yozapps",
-  description: "Yozapps uygulamaları: Holes, One Tap Jump ve Safe Oto.",
+  description: "Yozapps uygulamaları: Holes, One Tap Jump, Type to Boom ve Safe Oto.",
 };
 
 export default function AppsPage() {
