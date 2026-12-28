@@ -32,7 +32,7 @@ export const oneTapJumpPrivacy: { tr: LegalDoc; en: LegalDoc } = {
       {
         h: "Veri sorumlusu",
         p: [
-          `Uygulama, bağımsız mobil uygulama stüdyosu Yozapps (yozapps.com) tarafından geliştirilir ve yayınlanır. Bu politika kapsamındaki veriler bakımından veri sorumlusu Yozapps'tir. İletişim: ${mail}`,
+          `Uygulama, bağımsız mobil uygulama stüdyosu Yozapps (ozappstudio.com) tarafından geliştirilir ve yayınlanır. Bu politika kapsamındaki veriler bakımından veri sorumlusu Yozapps'tir. İletişim: ${mail}`,
         ],
       },
       {
@@ -127,7 +127,7 @@ export const oneTapJumpPrivacy: { tr: LegalDoc; en: LegalDoc } = {
       {
         h: "Who we are",
         p: [
-          `The App is developed and published by Yozapps (yozapps.com), an independent mobile app studio, which is the data controller for the data described in this policy. Contact: ${mail}`,
+          `The App is developed and published by Yozapps (ozappstudio.com), an independent mobile app studio, which is the data controller for the data described in this policy. Contact: ${mail}`,
         ],
       },
       {

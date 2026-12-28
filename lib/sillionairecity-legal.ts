@@ -32,7 +32,7 @@ export const sillionaireCityPrivacy: { tr: LegalDoc; en: LegalDoc } = {
       {
         h: "Biz kimiz?",
         p: [
-          `Uygulama, bağımsız bir mobil uygulama stüdyosu olan Yozapps (yozapps.com) tarafından geliştirilir ve yayımlanır; bu politikada anlatılan verilerin sorumlusu Yozapps'tir. İletişim: ${mail}`,
+          `Uygulama, bağımsız bir mobil uygulama stüdyosu olan Yozapps (ozappstudio.com) tarafından geliştirilir ve yayımlanır; bu politikada anlatılan verilerin sorumlusu Yozapps'tir. İletişim: ${mail}`,
         ],
       },
       {
@@ -115,7 +115,7 @@ export const sillionaireCityPrivacy: { tr: LegalDoc; en: LegalDoc } = {
       {
         h: "Who we are",
         p: [
-          `The App is developed and published by Yozapps (yozapps.com), an independent mobile app studio, which is the data controller for the data described in this policy. Contact: ${mail}`,
+          `The App is developed and published by Yozapps (ozappstudio.com), an independent mobile app studio, which is the data controller for the data described in this policy. Contact: ${mail}`,
         ],
       },
       {
