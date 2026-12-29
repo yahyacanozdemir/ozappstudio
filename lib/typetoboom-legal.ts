@@ -4,7 +4,7 @@ const mail = SUPPORT_EMAIL;
 const date = TYPETOBOOM_POLICY_DATE;
 
 // ---------------------------------------------------------------------------
-// Type to Boom Gizlilik Politikası — uygulamadaki gerçek veri akışına göre yazıldı
+// Type Boom Gizlilik Politikası — uygulamadaki gerçek veri akışına göre yazıldı
 // (ozwords/TypeToBoom/Services):
 // Firebase Analytics, Crashlytics, Remote Config, Cloud Messaging,
 // Firebase Anonymous Auth + Firestore (dünya sıralaması ve oyuncu şikâyetleri),
@@ -17,8 +17,8 @@ const date = TYPETOBOOM_POLICY_DATE;
 
 export const typeToBoomPrivacy: { tr: LegalDoc; en: LegalDoc } = {
   tr: {
-    title: "Type to Boom Gizlilik Politikası",
-    intro: `Yürürlük tarihi: ${date.tr}. Bu politika, Ozapp Studio tarafından geliştirilen ve App Store'da "Type Boom" adıyla yer alan Type to Boom mobil oyununun ("Uygulama") hangi verileri neden işlediğini açıklar.`,
+    title: "Type Boom Gizlilik Politikası",
+    intro: `Yürürlük tarihi: ${date.tr}. Bu politika, Ozapp Studio tarafından geliştirilen ve App Store'da "Type Boom" adıyla yer alan Type Boom mobil oyununun ("Uygulama") hangi verileri neden işlediğini açıklar.`,
     sections: [
       {
         h: "Özet",
@@ -125,8 +125,8 @@ export const typeToBoomPrivacy: { tr: LegalDoc; en: LegalDoc } = {
     ],
   },
   en: {
-    title: "Type to Boom Privacy Policy",
-    intro: `Effective date: ${date.en}. This policy explains what data the Type to Boom mobile game ("the App"), developed by Ozapp Studio and listed on the App Store as "Type Boom", processes and why.`,
+    title: "Type Boom Privacy Policy",
+    intro: `Effective date: ${date.en}. This policy explains what data the Type Boom mobile game ("the App"), developed by Ozapp Studio and listed on the App Store as "Type Boom", processes and why.`,
     sections: [
       {
         h: "Summary",
@@ -236,7 +236,7 @@ export const typeToBoomPrivacy: { tr: LegalDoc; en: LegalDoc } = {
 
 export const typeToBoomSupport: { tr: LegalDoc; en: LegalDoc } = {
   tr: {
-    title: "Type to Boom Destek",
+    title: "Type Boom Destek",
     intro: `Bir sorun mu yaşıyorsunuz ya da öneriniz mi var? Aşağıdaki sık sorulan sorulara göz atın veya bize ${mail} adresinden yazın. Genellikle 2 iş günü içinde yanıt veririz.`,
     sections: [
       {
@@ -309,7 +309,7 @@ export const typeToBoomSupport: { tr: LegalDoc; en: LegalDoc } = {
     ],
   },
   en: {
-    title: "Type to Boom Support",
+    title: "Type Boom Support",
     intro: `Having trouble or have a suggestion? Check the FAQ below or email us at ${mail}. We usually reply within 2 business days.`,
     sections: [
       {

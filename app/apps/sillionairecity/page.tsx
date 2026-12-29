@@ -23,9 +23,9 @@ export default function Page() {
         <Link href="/apps/sillionairecity/terms/" className="hover:text-fg transition-colors">Terms · Koşullar</Link>
       </nav>
       <DetailNav
-        nextHref="/apps/safeoto/"
-        nextName="Safe Oto"
-        nextIcon="/safeoto/icon.jpg"
+        nextHref="/apps/typetoboom/"
+        nextName="Type Boom"
+        nextIcon="/typetoboom/icon.png"
       />
       <Footer />
     </main>

@@ -9,7 +9,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Holes — Tilt · Balance · Escape | Ozapp Studio",
   description:
-    "Holes: 500+ seviyeli minimalist denge oyunu. Eğ, dengede tut, kaç. App Store'da çok yakında.",
+    "Holes: 500+ seviyeli minimalist denge oyunu. Eğ, dengede tut, kaç. App Store'da yayında.",
 };
 
 export default function HolesPage() {

@@ -5,8 +5,8 @@ import LegalPage from "@/components/LegalPage";
 import { typeToBoomSupport } from "@/lib/typetoboom-legal";
 
 export const metadata: Metadata = {
-  title: "Type to Boom — Support | Ozapp Studio",
-  description: "Type to Boom destek ve sık sorulan sorular / Type to Boom support and FAQ.",
+  title: "Type Boom — Support | Ozapp Studio",
+  description: "Type Boom destek ve sık sorulan sorular / Type Boom support and FAQ.",
 };
 
 export default function TypeToBoomSupportPage() {
@@ -15,11 +15,11 @@ export default function TypeToBoomSupportPage() {
       <Nav />
       <LegalPage
         docs={typeToBoomSupport}
-        kicker={{ tr: "Type to Boom · Destek", en: "Type to Boom · Support" }}
+        kicker={{ tr: "Type Boom · Destek", en: "Type Boom · Support" }}
         links={[
           { href: "/apps/typetoboom/privacy/", label: { tr: "Gizlilik Politikası", en: "Privacy Policy" } },
           { href: "/contact/", label: { tr: "İletişim Formu", en: "Contact Form" } },
-          { href: "/apps/typetoboom/", label: { tr: "Type to Boom'a dön", en: "Back to Type to Boom" } },
+          { href: "/apps/typetoboom/", label: { tr: "Type Boom'a dön", en: "Back to Type Boom" } },
         ]}
       />
       <Footer />

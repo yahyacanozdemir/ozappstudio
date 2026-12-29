@@ -7,7 +7,7 @@ const LINKS = [
   {
     key: "appstore",
     label: "App Store",
-    href: "https://apps.apple.com/tr/developer/yahya-can-ozdemir/id1895136077",
+    href: "https://apps.apple.com/developer/id6838233081",
     gradient: "from-fuchsia-500 via-purple-600 to-indigo-600",
     shadow: "shadow-purple-500/30",
     icon: (

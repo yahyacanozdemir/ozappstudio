@@ -84,7 +84,8 @@ const dict = {
     "holes.stat2": "Top Stili",
     "holes.stat3": "Kontrol Stili",
     "holes.stat4": "Çevrimdışı",
-    "holes.status": "App Store'da çok yakında",
+    "holes.status": "App Store'da yayında",
+    "holes.download": "App Store'dan İndir",
 
     "onetapjump.badge": "İkinci Oyunumuz",
     "onetapjump.tagline": "Tap · Hold · Leap",
@@ -119,7 +120,7 @@ const dict = {
     "typetoboom.headline2": "Çatlat.",
     "typetoboom.headline3": "Patlat.",
     "typetoboom.intro":
-      "Type to Boom, her doğru cevabın patladığı bir kelime oyunu: harflere bak, gizli kelimeleri bul ve klavyeden yaz. Bulduğun her kelime çatlar, parçalanır ve 3 boyutlu parçalar halinde sahneden uçar.",
+      "Type Boom, her doğru cevabın patladığı bir kelime oyunu: harflere bak, gizli kelimeleri bul ve klavyeden yaz. Bulduğun her kelime çatlar, parçalanır ve 3 boyutlu parçalar halinde sahneden uçar.",
     "typetoboom.desc":
       "İki harfli ısınma turlarıyla başlar, kelimeler uzadıkça hem bölümler zorlaşır hem patlamalar büyür. Kelimeleri art arda ve hızlı bul, komboyu büyüt; sesi ve titreşimiyle her patlamayı elinde hisset.",
     "typetoboom.f1.title": "Her kelime bir patlama",
@@ -138,7 +139,8 @@ const dict = {
     "typetoboom.stat2": "Dil",
     "typetoboom.stat3": "Oyun Modu",
     "typetoboom.stat4": "Reklamsız İlk Bölüm",
-    "typetoboom.status": "App Store'da çok yakında",
+    "typetoboom.status": "App Store'da yayında",
+    "typetoboom.download": "App Store'dan İndir",
 
     "sillionairecity.badge": "Dördüncü Oyunumuz",
     "sillionairecity.tagline": "Kur · Kazan · Büyüt",
@@ -306,7 +308,8 @@ const dict = {
     "holes.stat2": "Ball Skins",
     "holes.stat3": "Control Styles",
     "holes.stat4": "Offline",
-    "holes.status": "Coming soon to the App Store",
+    "holes.status": "Now on the App Store",
+    "holes.download": "Download on the App Store",
 
     "onetapjump.badge": "Our Second Game",
     "onetapjump.tagline": "Tap · Hold · Leap",
@@ -341,7 +344,7 @@ const dict = {
     "typetoboom.headline2": "Crack.",
     "typetoboom.headline3": "Boom.",
     "typetoboom.intro":
-      "Type to Boom is a word game where every correct answer explodes: look at the letters, find the hidden words and type them on the keyboard. Each word you find cracks, shatters and flies off the stage in 3D pieces.",
+      "Type Boom is a word game where every correct answer explodes: look at the letters, find the hidden words and type them on the keyboard. Each word you find cracks, shatters and flies off the stage in 3D pieces.",
     "typetoboom.desc":
       "It starts with two-letter warm-ups; as the words grow longer, the levels get harder and the blasts get bigger. Find words fast and back to back to build your combo, and feel every explosion through sound and haptics.",
     "typetoboom.f1.title": "Every word is a blast",
@@ -360,7 +363,8 @@ const dict = {
     "typetoboom.stat2": "Languages",
     "typetoboom.stat3": "Game Modes",
     "typetoboom.stat4": "Ad-Free First Levels",
-    "typetoboom.status": "Coming soon to the App Store",
+    "typetoboom.status": "Now on the App Store",
+    "typetoboom.download": "Download on the App Store",
 
     "sillionairecity.badge": "Our Fourth Game",
     "sillionairecity.tagline": "Build · Earn · Expand",

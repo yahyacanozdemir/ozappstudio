@@ -22,9 +22,9 @@ export default function OneTapJumpPage() {
         <Link href="/apps/onetapjump/privacy/" className="hover:text-fg transition-colors">Privacy · Gizlilik</Link>
       </nav>
       <DetailNav
-        nextHref="/apps/typetoboom/"
-        nextName="Type to Boom"
-        nextIcon="/typetoboom/icon.png"
+        nextHref="/apps/sillionairecity/"
+        nextName="Sillionaire City"
+        nextIcon="/sillionairecity/icon.png"
       />
       <Footer />
     </main>

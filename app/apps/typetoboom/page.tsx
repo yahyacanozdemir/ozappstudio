@@ -7,9 +7,9 @@ import { typeToBoomConfig } from "@/lib/showcase-configs";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Type to Boom — Type · Crack · Boom | Ozapp Studio",
+  title: "Type Boom — Type · Crack · Boom | Ozapp Studio",
   description:
-    "Type to Boom: her doğru kelimenin patladığı 3D kelime oyunu. Harfleri yaz, çatlat, patlat; 250 bölüm, 8 dil ve sonsuz mod. App Store'da çok yakında.",
+    "Type Boom: her doğru kelimenin patladığı 3D kelime oyunu. Harfleri yaz, çatlat, patlat; 250 bölüm, 8 dil ve sonsuz mod. App Store'da yayında.",
 };
 
 export default function TypeToBoomPage() {
@@ -22,9 +22,9 @@ export default function TypeToBoomPage() {
         <Link href="/apps/typetoboom/privacy/" className="hover:text-fg transition-colors">Privacy · Gizlilik</Link>
       </nav>
       <DetailNav
-        nextHref="/apps/sillionairecity/"
-        nextName="Sillionaire City"
-        nextIcon="/sillionairecity/icon.png"
+        nextHref="/apps/holes/"
+        nextName="Holes"
+        nextIcon="/holes/icon.png"
       />
       <Footer />
     </main>

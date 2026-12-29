@@ -31,6 +31,7 @@ export const holesConfig: ShowcaseConfig = {
     { v: 5, s: "", labelKey: "holes.stat3" },
     { v: 100, s: "%", labelKey: "holes.stat4" },
   ],
+  storeUrl: "https://apps.apple.com/app/id6838233079",
 };
 
 export const oneTapJumpConfig: ShowcaseConfig = {
@@ -68,7 +69,7 @@ export const oneTapJumpConfig: ShowcaseConfig = {
 export const typeToBoomConfig: ShowcaseConfig = {
   id: "typetoboom",
   prefix: "typetoboom",
-  letters: "TYPE TO|BOOM",
+  letters: "TYPE|BOOM",
   icon: "/typetoboom/icon.png",
   introPhone: "/typetoboom/raw/1.png",
   featureImages: [
@@ -97,6 +98,7 @@ export const typeToBoomConfig: ShowcaseConfig = {
     { v: 2, s: "", labelKey: "typetoboom.stat3" },
     { v: 15, s: "", labelKey: "typetoboom.stat4" },
   ],
+  storeUrl: "https://apps.apple.com/app/id6851704711",
 };
 
 export const sillionaireCityConfig: ShowcaseConfig = {
