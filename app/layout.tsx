@@ -18,7 +18,7 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   title: "Ozapp Studio — Mobil Uygulama Stüdyosu",
   description:
-    "Ozapp Studio: mobil odaklı bağımsız bir uygulama stüdyosu. Yenilikçi, Özgün, Zarif uygulamalar — Sillionaire City, Type Boom, Holes, One Tap Jump ve Safe Oto.",
+    "Ozapp Studio: mobil odaklı bağımsız bir uygulama stüdyosu. Yenilikçi, Özgün, Zarif uygulamalar — Sillionaire City, Type Boom, Holes ve One Tap Jump.",
   icons: { icon: "/favicon.svg" },
 };
 

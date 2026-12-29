@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: "Uygulamalar — Ozapp Studio",
-  description: "Ozapp Studio uygulamaları: Sillionaire City, Type Boom, Holes, One Tap Jump ve Safe Oto.",
+  description: "Ozapp Studio uygulamaları: Sillionaire City, Type Boom, Holes ve One Tap Jump.",
 };
 
 export default function AppsPage() {

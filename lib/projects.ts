@@ -54,16 +54,6 @@ export const projects: Project[] = [
     flagship: true,
   },
   {
-    year: 2025,
-    name: "Safe Oto",
-    tr: "Kurumsal ikinci el otomobil ilanlarını tek platformda toplayan yeni nesil karşılaştırma uygulaması. App Store'da yayında.",
-    en: "A new-generation comparison app gathering corporate second-hand car listings on one platform. Live on the App Store.",
-    tech: ["iOS", "Swift", "Firebase", "Push"],
-    url: "/apps/safeoto",
-    store: true,
-    flagship: true,
-  },
-  {
     year: 2024,
     name: "BTCTrader101",
     tr: "Kripto borsası arayüz çalışması: canlı fiyat akışı, grafikler ve alım-satım deneyimi üzerine bir iOS vaka projesi.",

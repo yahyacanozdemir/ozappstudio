@@ -50,8 +50,6 @@ const dict = {
       "Harfleri yaz, kelimeyi çatlat, patlat: patlamalı 3D kelime oyunu.",
     "teaser.sillionairecity.line":
       "Kur, kazan, köprülerle adaları birleştir: 21 adalık şehir imparatorluğun seni bekliyor.",
-    "teaser.safeoto.line":
-      "Kurumsal ikinci el ilanları tek platformda: incele, karşılaştır, güvenle al.",
     "teaser.cta": "Detayları Gör",
     "teaser.soon.title": "Sırada ne var?",
     "teaser.soon.desc": "Yeni uygulamalarımız mutfakta. İpucu yok, sürpriz bol.",
@@ -170,30 +168,6 @@ const dict = {
     "sillionairecity.status": "App Store'da çok yakında",
     "sillionairecity.download": "App Store'dan İndir",
 
-    "safeoto.badge": "App Store'da Yayında",
-    "safeoto.tagline": "Güvenli · Hızlı · Kolay",
-    "safeoto.headline1": "İncele.",
-    "safeoto.headline2": "Karşılaştır.",
-    "safeoto.headline3": "Güvenle al.",
-    "safeoto.intro":
-      "Safe Oto, ikinci el otomobil satışı yapan kurumsal ve güvenilir firmaların ilanlarını tek bir platformda toplayarak araç satın alma sürecini daha güvenli, hızlı ve kolay hale getiren yeni nesil bir dijital platform.",
-    "safeoto.desc":
-      "Farklı kaynaklardaki araç ilanlarını inceleyin, karşılaştırın; detaylı araç bilgilerine ve firma üzerinden ekspertiz raporlarına tek noktadan ulaşın.",
-    "safeoto.f1.title": "Tüm ilanlar tek platformda",
-    "safeoto.f1.desc":
-      "Kurumsal ve güvenilir firmaların ikinci el ilanları tek bir akışta. Aradığınız aracı bulmak için onlarca site gezmenize gerek yok.",
-    "safeoto.f2.title": "Marka marka, model model",
-    "safeoto.f2.desc":
-      "Kategoriler, popüler markalar ve tüm modeller parmaklarınızın ucunda. Bütçenize ve zevkinize göre hızlı keşif.",
-    "safeoto.f3.title": "Karşılaştırın, ekspertize bakın",
-    "safeoto.f3.desc":
-      "Farklı kaynaklardaki araçları yan yana karşılaştırın; detaylı araç bilgileri ve ekspertiz raporlarıyla kararınızı güvenle verin.",
-    "safeoto.f4.title": "Favoriler ve fiyat takibi",
-    "safeoto.f4.desc":
-      "İlginizi çeken araçları favorilere ekleyin, fiyat değişimlerini takip edin, kaydedilmiş aramalarla güncel ilanları kaçırmayın.",
-    "safeoto.status": "App Store'da yayında",
-    "safeoto.download": "App Store'dan İndir",
-
     "app.copyright": "© 2026 Ozapp Studio",
     "detail.back": "Tüm Uygulamalar",
     "detail.next": "Diğer uygulamamız",
@@ -274,8 +248,6 @@ const dict = {
       "Type the letters, crack the word, boom: an explosive 3D word game.",
     "teaser.sillionairecity.line":
       "Build, earn and join islands with bridges: a 21-island city empire is waiting for you.",
-    "teaser.safeoto.line":
-      "Corporate second-hand car listings on one platform: browse, compare, buy with confidence.",
     "teaser.cta": "View Details",
     "teaser.soon.title": "What's next?",
     "teaser.soon.desc": "New apps are in the kitchen. No hints — plenty of surprise.",
@@ -393,30 +365,6 @@ const dict = {
     "sillionairecity.stat4": "Missions",
     "sillionairecity.status": "Coming soon to the App Store",
     "sillionairecity.download": "Download on the App Store",
-
-    "safeoto.badge": "Live on the App Store",
-    "safeoto.tagline": "Safe · Fast · Easy",
-    "safeoto.headline1": "Browse.",
-    "safeoto.headline2": "Compare.",
-    "safeoto.headline3": "Buy with confidence.",
-    "safeoto.intro":
-      "Safe Oto is a new-generation digital platform that gathers listings from trusted, corporate second-hand car dealers in one place — making car buying safer, faster and easier.",
-    "safeoto.desc":
-      "Browse and compare listings from different sources, and reach detailed car info and dealer expertise reports from a single point.",
-    "safeoto.f1.title": "Every listing, one platform",
-    "safeoto.f1.desc":
-      "Second-hand listings from trusted corporate dealers in a single feed. No more hopping between dozens of sites to find your car.",
-    "safeoto.f2.title": "Brand by brand, model by model",
-    "safeoto.f2.desc":
-      "Categories, popular brands and every model at your fingertips. Discover fast, by budget and taste.",
-    "safeoto.f3.title": "Compare with expert reports",
-    "safeoto.f3.desc":
-      "Compare cars from different sources side by side, and decide with confidence using detailed car info and expertise reports.",
-    "safeoto.f4.title": "Favorites & price tracking",
-    "safeoto.f4.desc":
-      "Add cars to favorites, track price changes, and never miss fresh listings with saved searches.",
-    "safeoto.status": "Now on the App Store",
-    "safeoto.download": "Download on the App Store",
 
     "app.copyright": "© 2026 Ozapp Studio",
     "detail.back": "All Apps",

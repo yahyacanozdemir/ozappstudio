@@ -58,16 +58,6 @@ const TEASERS: Teaser[] = [
     lineKey: "teaser.onetapjump.line",
     badgeKey: "onetapjump.status",
   },
-  {
-    href: "/apps/safeoto/",
-    storeUrl: "https://apps.apple.com/tr/app/safe-oto/id6763045878",
-    icon: "/safeoto/icon.jpg",
-    visual: "/safeoto/store/cover.jpg",
-    name: "Safe Oto",
-    taglineKey: "safeoto.tagline",
-    lineKey: "teaser.safeoto.line",
-    badgeKey: "safeoto.status",
-  },
 ];
 
 function AppleLogo() {

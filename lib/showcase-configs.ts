@@ -126,34 +126,3 @@ export const sillionaireCityConfig: ShowcaseConfig = {
   ],
   storeUrl: STORE_LIVE ? STORE_URL : undefined,
 };
-
-export const safeotoConfig: ShowcaseConfig = {
-  id: "safeoto",
-  prefix: "safeoto",
-  letters: "SAFE OTO",
-  icon: "/safeoto/icon.jpg",
-  introPhone: "/safeoto/ss/splash.jpg",
-  featureImages: [
-    "/safeoto/ss/1.jpg",
-    "/safeoto/ss/3.jpg",
-    "/safeoto/ss/5.jpg",
-    "/safeoto/ss/2.jpg",
-  ],
-  gallery: [
-    "/safeoto/store/cover.jpg",
-    "/safeoto/store/1.jpg",
-    "/safeoto/store/2.jpg",
-    "/safeoto/store/3.jpg",
-    "/safeoto/store/4.jpg",
-    "/safeoto/store/5.jpg",
-    "/safeoto/store/6.jpg",
-    "/safeoto/store/7.jpg",
-    "/safeoto/store/8.jpg",
-    "/safeoto/store/9.jpg",
-  ],
-  keywords: [
-    "ikinci el", "kurumsal", "güvenilir", "karşılaştır", "ekspertiz",
-    "favoriler", "fiyat takibi", "tek platform", "safe oto",
-  ],
-  storeUrl: "https://apps.apple.com/tr/app/safe-oto/id6763045878",
-};
