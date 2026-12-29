@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { useLang, type DictKey } from "@/lib/i18n";
+import { STORE_LIVE, STORE_URL } from "@/lib/sillionairecity";
 
 interface Teaser {
   href: string;
@@ -48,6 +49,16 @@ const TEASERS: Teaser[] = [
     badgeKey: "typetoboom.status",
   },
   {
+    href: "/apps/sillionairecity/",
+    storeUrl: STORE_LIVE ? STORE_URL : "https://apps.apple.com/tr/developer/yahya-can-ozdemir/id1895136077",
+    icon: "/sillionairecity/icon.png",
+    visual: "/sillionairecity/{lang}/screen-1.jpg",
+    name: "Sillionaire City",
+    taglineKey: "sillionairecity.tagline",
+    lineKey: "teaser.sillionairecity.line",
+    badgeKey: "sillionairecity.status",
+  },
+  {
     href: "/apps/safeoto/",
     storeUrl: "https://apps.apple.com/tr/app/safe-oto/id6763045878",
     icon: "/safeoto/icon.jpg",
@@ -68,7 +79,7 @@ function AppleLogo() {
 }
 
 function TeaserCard({ tz, i }: { tz: Teaser; i: number }) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
 
   return (
     <motion.div
@@ -133,7 +144,7 @@ function TeaserCard({ tz, i }: { tz: Teaser; i: number }) {
           <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,var(--glow),transparent_70%)]" />
           <div className="absolute left-1/2 top-10 -translate-x-1/2 w-40 sm:w-48 transition-all duration-500 ease-out group-hover:-translate-y-4 group-hover:rotate-[3deg] rotate-[6deg]">
             <Image
-              src={tz.visual}
+              src={tz.visual.replace("{lang}", lang)}
               alt={`${tz.name} screenshot`}
               width={760}
               height={1650}

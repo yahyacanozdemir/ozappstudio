@@ -1,6 +1,7 @@
 // Uygulama yasal / destek sayfalarının ortak sabitleri.
 // Destek e-postası tek yerden yönetilir: tüm gizlilik + destek sayfaları buradan okur.
-export const SUPPORT_EMAIL = "support@ozappstudio.com";
+// support@ozappstudio.com posta kutusu/yönlendirmesi açılınca burayı değiştir; açılmadan değiştirme, mesajlar kaybolur.
+export const SUPPORT_EMAIL = "support@yozapps.com";
 
 // Geriye dönük ad (Holes metinleri bunu kullanıyor).
 export const HOLES_SUPPORT_EMAIL = SUPPORT_EMAIL;

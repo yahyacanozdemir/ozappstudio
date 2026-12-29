@@ -19,7 +19,7 @@ const dict = {
     "home.h1b": "Özgün.",
     "home.h1c": "Zarif.",
     "home.sub":
-      "Yozapps, mobil odaklı bağımsız bir uygulama stüdyosu. Kurumsallaşma yolunda ilerleyen genç bir girişimiz; fikirleri özenle, uçtan uca ürüne dönüştürüyoruz.",
+      "Ozapp Studio, mobil odaklı bağımsız bir uygulama stüdyosu. Kurumsallaşma yolunda ilerleyen genç bir girişimiz; fikirleri özenle, uçtan uca ürüne dönüştürüyoruz.",
     "home.cta1": "Uygulamalarımız",
     "home.cta2": "Projelerimiz",
     "home.scroll": "Kaydır",
@@ -32,7 +32,7 @@ const dict = {
       "Tasarımından koduna her detayına emek verdiğimiz, mağazadaki işlerimiz.",
     "home.values.title": "Değerlerimiz",
     "home.values.desc":
-      "İsmimiz, değerlerimizin baş harflerinden geliyor.",
+      "Adımızdaki OZ, Özgün ve Zarif'in baş harflerinden geliyor; Yenilikçilik ise ikisinin de itici gücü.",
     "values.y.t": "Yenilikçi",
     "values.y.d":
       "Her üründe yeni bir fikrin, taze bir yaklaşımın peşindeyiz. Denenmişi tekrar etmek yerine kendi yolumuzu çiziyoruz.",
@@ -48,6 +48,8 @@ const dict = {
       "Tek dokunuşla dikey tırmanış: basılı tut, nişan al, zıpla.",
     "teaser.typetoboom.line":
       "Harfleri yaz, kelimeyi çatlat, patlat: patlamalı 3D kelime oyunu.",
+    "teaser.sillionairecity.line":
+      "Kur, kazan, köprülerle adaları birleştir: 21 adalık şehir imparatorluğun seni bekliyor.",
     "teaser.safeoto.line":
       "Kurumsal ikinci el ilanları tek platformda: incele, karşılaştır, güvenle al.",
     "teaser.cta": "Detayları Gör",
@@ -138,6 +140,34 @@ const dict = {
     "typetoboom.stat4": "Reklamsız İlk Bölüm",
     "typetoboom.status": "App Store'da çok yakında",
 
+    "sillionairecity.badge": "Dördüncü Oyunumuz",
+    "sillionairecity.tagline": "Kur · Kazan · Büyüt",
+    "sillionairecity.headline1": "Kur.",
+    "sillionairecity.headline2": "Kazan.",
+    "sillionairecity.headline3": "Adaları birleştir.",
+    "sillionairecity.intro":
+      "Milyoner parasını sayar, milyarder adalarını sayar, Sillionaire o adalara şehir kurar. Sillionaire City, yıllar önce tarayıcıda oynadığımız şehir oyunlarının keyfini telefon için yapılmış yepyeni bir oyunla geri getiriyor.",
+    "sillionairecity.desc":
+      "Her şey küçük bir ada, bir avuç para ve deniz gören bir kulübeyle başlıyor. İlk kiracınla sözleşme yap, bir kafe aç, kirayı topla ve devam et: bir bakmışsın köprülerin denizi aşmış, bütün takımada gece ışıl ışıl.",
+    "sillionairecity.f1.title": "Şehrini kur",
+    "sillionairecity.f1.desc":
+      "Sahil kulübesinden cam kulelere 200'den fazla yapı ve dekor, dünyanın ve hayal gücünün 35 harikası. Her yapıyı sokağa, denize ya da gün batımına çevir.",
+    "sillionairecity.f2.title": "Denizi aş",
+    "sillionairecity.f2.desc":
+      "Sisin içinde seni bekleyen 21 ada ve onları bağlayan 20 köprü. İstersen iki adanın arasındaki denizi doldur, tek ada yap.",
+    "sillionairecity.f3.title": "Gerçekten zenginleş",
+    "sillionairecity.f3.desc":
+      "Kiracını seç: hemen gelen küçük kira mı, sonra gelen büyük kazanç mı? Kendine has karakterleri olan 10 danışman tut, onları zirveye taşı.",
+    "sillionairecity.f4.title": "Hiç uyumayan bir şehir",
+    "sillionairecity.f4.desc":
+      "Minik insanlar yürür, alışveriş yapar, akşam evine döner. Gece gündüz, yağmur, sis ve karanlıkta parlayan pencereler; 58 görev, günlük hediyeler ve gezebileceğin komşu şehirler. İnternetsiz de oynanır.",
+    "sillionairecity.stat1": "Yapı ve Dekor",
+    "sillionairecity.stat2": "Ada",
+    "sillionairecity.stat3": "Harika",
+    "sillionairecity.stat4": "Görev",
+    "sillionairecity.status": "App Store'da çok yakında",
+    "sillionairecity.download": "App Store'dan İndir",
+
     "safeoto.badge": "App Store'da Yayında",
     "safeoto.tagline": "Güvenli · Hızlı · Kolay",
     "safeoto.headline1": "İncele.",
@@ -162,14 +192,14 @@ const dict = {
     "safeoto.status": "App Store'da yayında",
     "safeoto.download": "App Store'dan İndir",
 
-    "app.copyright": "© 2026 Yozapps",
+    "app.copyright": "© 2026 Ozapp Studio",
     "detail.back": "Tüm Uygulamalar",
     "detail.next": "Diğer uygulamamız",
 
     "projects.kicker": "Yolculuğumuz",
     "projects.title": "Yıllara Göre Projeler",
     "projects.desc":
-      "Yozapps'e uzanan yolda geliştirdiğimiz mobil projeler. Her satır kod, bugünkü ürün anlayışımızın bir tuğlası oldu.",
+      "Ozapp Studio'ya uzanan yolda geliştirdiğimiz mobil projeler. Her satır kod, bugünkü ürün anlayışımızın bir tuğlası oldu.",
     "projects.github": "GitHub'da İncele",
     "projects.appstore": "App Store'da Gör",
     "projects.soon": "Yayına hazırlanıyor",
@@ -179,7 +209,7 @@ const dict = {
 
     "about.title": "Hakkında",
     "about.p1":
-      "Yozapps, mobil odaklı bağımsız bir uygulama stüdyosu. Kurumsallaşma yolunda ilerleyen genç bir girişim olarak, kullanıcıların her gün severek açacağı ürünler geliştiriyoruz.",
+      "Ozapp Studio, mobil odaklı bağımsız bir uygulama stüdyosu. Kurumsallaşma yolunda ilerleyen genç bir girişim olarak, kullanıcıların her gün severek açacağı ürünler geliştiriyoruz.",
     "about.p2":
       "2020'den bu yana Android, iOS ve Flutter ekosistemlerinde ürettiğimiz projelerin birikimiyle, bugün uygulamalarımızı App Store'da dünyayla buluşturuyoruz. Küçük bir ekibin özeniyle, büyük bir stüdyonun disipliniyle çalışıyoruz.",
     "about.founder": "Kurucu",
@@ -212,7 +242,7 @@ const dict = {
     "home.h1b": "Original.",
     "home.h1c": "Elegant.",
     "home.sub":
-      "Yozapps is an independent, mobile-first app studio. We are a young venture on the road to becoming an established company — turning ideas into polished products, end to end.",
+      "Ozapp Studio is an independent, mobile-first app studio. We are a young venture on the road to becoming an established company — turning ideas into polished products, end to end.",
     "home.cta1": "Our Apps",
     "home.cta2": "Our Projects",
     "home.scroll": "Scroll",
@@ -224,7 +254,7 @@ const dict = {
     "home.apps.desc":
       "The work we ship to the store — crafted down to the last detail, from design to code.",
     "home.values.title": "Our Values",
-    "home.values.desc": "Our name comes from the initials of our values.",
+    "home.values.desc": "The OZ in our name comes from Özgün (original) and Zarif (elegant); innovation drives them both.",
     "values.y.t": "Yenilikçi — Innovative",
     "values.y.d":
       "We chase a fresh idea in every product. Instead of repeating the proven, we draw our own path.",
@@ -240,6 +270,8 @@ const dict = {
       "A one-touch vertical climb: hold to aim, release to leap.",
     "teaser.typetoboom.line":
       "Type the letters, crack the word, boom: an explosive 3D word game.",
+    "teaser.sillionairecity.line":
+      "Build, earn and join islands with bridges: a 21-island city empire is waiting for you.",
     "teaser.safeoto.line":
       "Corporate second-hand car listings on one platform: browse, compare, buy with confidence.",
     "teaser.cta": "View Details",
@@ -330,6 +362,34 @@ const dict = {
     "typetoboom.stat4": "Ad-Free First Levels",
     "typetoboom.status": "Coming soon to the App Store",
 
+    "sillionairecity.badge": "Our Fourth Game",
+    "sillionairecity.tagline": "Build · Earn · Expand",
+    "sillionairecity.headline1": "Build.",
+    "sillionairecity.headline2": "Earn.",
+    "sillionairecity.headline3": "Join the islands.",
+    "sillionairecity.intro":
+      "Millionaires count their money. Billionaires count their islands. Sillionaires build a city on them. Sillionaire City brings back the golden age of browser city games as a brand-new game, made for your phone.",
+    "sillionairecity.desc":
+      "It starts with one small island, a handful of coins and a cabin with a sea view. Sign your first tenant, open a café, collect the rent and keep going: before long your bridges cross the ocean and the whole archipelago is lit up at night.",
+    "sillionairecity.f1.title": "Build your skyline",
+    "sillionairecity.f1.desc":
+      "Over 200 buildings and decorations, from beach cabins to glass towers, plus 35 wonders of the world and of your imagination. Turn every one to face the street, the sea or the sunset.",
+    "sillionairecity.f2.title": "Grow across the sea",
+    "sillionairecity.f2.desc":
+      "21 islands waiting in the mist and 20 bridges to connect them. Or fill the sea between two islands and turn them into one.",
+    "sillionairecity.f3.title": "Get seriously rich",
+    "sillionairecity.f3.desc":
+      "Choose your tenants: quick rent now or a big payday later? Hire 10 advisors with real personalities and train them to the top.",
+    "sillionairecity.f4.title": "A city that never sleeps",
+    "sillionairecity.f4.desc":
+      "Tiny people walk, shop and go home at night. Day and night, rain and mist, windows glowing after dark; 58 missions, daily gifts and neighbour cities to visit. You can play offline too.",
+    "sillionairecity.stat1": "Buildings & Decor",
+    "sillionairecity.stat2": "Islands",
+    "sillionairecity.stat3": "Wonders",
+    "sillionairecity.stat4": "Missions",
+    "sillionairecity.status": "Coming soon to the App Store",
+    "sillionairecity.download": "Download on the App Store",
+
     "safeoto.badge": "Live on the App Store",
     "safeoto.tagline": "Safe · Fast · Easy",
     "safeoto.headline1": "Browse.",
@@ -354,14 +414,14 @@ const dict = {
     "safeoto.status": "Now on the App Store",
     "safeoto.download": "Download on the App Store",
 
-    "app.copyright": "© 2026 Yozapps",
+    "app.copyright": "© 2026 Ozapp Studio",
     "detail.back": "All Apps",
     "detail.next": "Our other app",
 
     "projects.kicker": "Our Journey",
     "projects.title": "Projects by Year",
     "projects.desc":
-      "The mobile projects we built on the road to Yozapps. Every line of code became a brick in the product mindset we have today.",
+      "The mobile projects we built on the road to Ozapp Studio. Every line of code became a brick in the product mindset we have today.",
     "projects.github": "View on GitHub",
     "projects.appstore": "See on the App Store",
     "projects.soon": "Preparing for release",
@@ -371,7 +431,7 @@ const dict = {
 
     "about.title": "About",
     "about.p1":
-      "Yozapps is an independent, mobile-first app studio. As a young venture on the road to becoming an established company, we build products people love opening every day.",
+      "Ozapp Studio is an independent, mobile-first app studio. As a young venture on the road to becoming an established company, we build products people love opening every day.",
     "about.p2":
       "Since 2020 we have been shipping projects across the Android, iOS and Flutter ecosystems — and today that experience meets the world through our apps on the App Store. We work with the care of a small team and the discipline of a big studio.",
     "about.founder": "Founder",
@@ -404,7 +464,7 @@ export function LangProvider({ children }: { children: React.ReactNode }) {
   const [lang, setLangState] = useState<Lang>("tr");
 
   useEffect(() => {
-    const saved = localStorage.getItem("yoz-lang") as Lang | null;
+    const saved = localStorage.getItem("oz-lang") as Lang | null;
     let initial: Lang = "tr";
     if (saved === "tr" || saved === "en") initial = saved;
     else if (!navigator.language.toLowerCase().startsWith("tr")) initial = "en";
@@ -414,7 +474,7 @@ export function LangProvider({ children }: { children: React.ReactNode }) {
 
   const setLang = (l: Lang) => {
     setLangState(l);
-    localStorage.setItem("yoz-lang", l);
+    localStorage.setItem("oz-lang", l);
     document.documentElement.lang = l;
   };
 

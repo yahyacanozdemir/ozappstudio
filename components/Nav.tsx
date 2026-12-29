@@ -39,7 +39,7 @@ export default function Nav() {
         <div className="rounded-2xl border border-border-c bg-bg/70 backdrop-blur-xl shadow-lg shadow-black/5">
           <div className="flex items-center justify-between px-4 py-2.5">
             <Link href="/" className="font-display text-xl font-bold tracking-tight">
-              <span className="text-gradient">Yoz</span>apps
+              <span className="text-gradient">Oz</span>app Studio
             </Link>
 
             <div className="hidden md:flex items-center gap-5">

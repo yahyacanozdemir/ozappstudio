@@ -5,9 +5,9 @@ import ProjectsTimeline from "@/components/ProjectsTimeline";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Yıllara Göre Projeler — Yozapps",
+  title: "Yıllara Göre Projeler — Ozapp Studio",
   description:
-    "2020'den bugüne Yozapps'e uzanan yolda geliştirdiğimiz mobil projeler.",
+    "2020'den bugüne Ozapp Studio'ya uzanan yolda geliştirdiğimiz mobil projeler.",
 };
 
 export default function ProjectsPage() {

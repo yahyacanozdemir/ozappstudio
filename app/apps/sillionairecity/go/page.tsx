@@ -5,7 +5,7 @@ import SillionaireLanding from "@/components/SillionaireLanding";
 
 // Oyun yüklü değilken bir oyun bağlantısına dokunan kişi buraya gelir (yüklüyse iOS doğrudan oyunu açar).
 export const metadata: Metadata = {
-  title: "Sillionaire City | Yozapps",
+  title: "Sillionaire City | Ozapp Studio",
   description: "Sillionaire City'yi aç / Open Sillionaire City.",
   robots: { index: false },
 };

@@ -6,9 +6,9 @@ import ValuesBand from "@/components/ValuesBand";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Hakkında — Yozapps",
+  title: "Hakkında — Ozapp Studio",
   description:
-    "Yozapps: mobil odaklı bağımsız bir uygulama stüdyosu. Yenilikçi, Özgün, Zarif uygulamalar.",
+    "Ozapp Studio: mobil odaklı bağımsız bir uygulama stüdyosu. Yenilikçi, Özgün, Zarif uygulamalar.",
 };
 
 export default function AboutPage() {

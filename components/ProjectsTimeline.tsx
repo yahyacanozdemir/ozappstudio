@@ -132,8 +132,8 @@ export default function ProjectsTimeline() {
                     }`}
                   >
                     {p.flagship && (
-                      <span className="absolute top-4 right-5 rounded-full bg-accent/15 border border-accent/40 px-3 py-1 text-[10px] font-bold tracking-widest uppercase text-accent">
-                        Yozapps
+                      <span lang="en" className="absolute top-4 right-5 rounded-full bg-accent/15 border border-accent/40 px-3 py-1 text-[10px] font-bold tracking-widest uppercase text-accent">
+                        Ozapp Studio
                       </span>
                     )}
                     <h3 className="font-display font-bold text-2xl sm:text-3xl tracking-tight">

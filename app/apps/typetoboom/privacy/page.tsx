@@ -5,7 +5,7 @@ import LegalPage from "@/components/LegalPage";
 import { typeToBoomPrivacy } from "@/lib/typetoboom-legal";
 
 export const metadata: Metadata = {
-  title: "Type to Boom — Privacy Policy | Yozapps",
+  title: "Type to Boom — Privacy Policy | Ozapp Studio",
   description: "Type to Boom gizlilik politikası / Type to Boom privacy policy.",
 };
 

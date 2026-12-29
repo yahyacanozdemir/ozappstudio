@@ -5,7 +5,7 @@ import LegalPage from "@/components/LegalPage";
 import { oneTapJumpPrivacy } from "@/lib/onetapjump-legal";
 
 export const metadata: Metadata = {
-  title: "One Tap Jump — Privacy Policy | Yozapps",
+  title: "One Tap Jump — Privacy Policy | Ozapp Studio",
   description: "One Tap Jump gizlilik politikası / One Tap Jump privacy policy.",
 };
 

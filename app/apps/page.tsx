@@ -5,8 +5,8 @@ import ComingSoon from "@/components/ComingSoon";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Uygulamalar — Yozapps",
-  description: "Yozapps uygulamaları: Holes, One Tap Jump, Type to Boom ve Safe Oto.",
+  title: "Uygulamalar — Ozapp Studio",
+  description: "Ozapp Studio uygulamaları: Holes, One Tap Jump, Type to Boom, Sillionaire City ve Safe Oto.",
 };
 
 export default function AppsPage() {

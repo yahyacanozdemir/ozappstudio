@@ -12,7 +12,7 @@ const mail = HOLES_SUPPORT_EMAIL;
 export const holesPrivacy: { tr: LegalDoc; en: LegalDoc } = {
   tr: {
     title: "Holes Gizlilik Politikası",
-    intro: `Yürürlük tarihi: ${HOLES_POLICY_DATE.tr}. Bu politika, Yozapps tarafından geliştirilen Holes mobil oyununun ("Uygulama") hangi verileri neden işlediğini açıklar.`,
+    intro: `Yürürlük tarihi: ${HOLES_POLICY_DATE.tr}. Bu politika, Ozapp Studio tarafından geliştirilen Holes mobil oyununun ("Uygulama") hangi verileri neden işlediğini açıklar.`,
     sections: [
       {
         h: "Özet",
@@ -27,7 +27,7 @@ export const holesPrivacy: { tr: LegalDoc; en: LegalDoc } = {
       {
         h: "Veri sorumlusu",
         p: [
-          `Uygulama, bağımsız mobil uygulama stüdyosu Yozapps (ozappstudio.com) tarafından geliştirilir ve yayınlanır. Bu politika kapsamındaki veriler bakımından veri sorumlusu Yozapps'tir. İletişim: ${mail}`,
+          `Uygulama, bağımsız mobil uygulama stüdyosu Ozapp Studio (ozappstudio.com) tarafından geliştirilir ve yayınlanır. Bu politika kapsamındaki veriler bakımından veri sorumlusu Ozapp Studio'dur. İletişim: ${mail}`,
         ],
       },
       {
@@ -95,7 +95,7 @@ export const holesPrivacy: { tr: LegalDoc; en: LegalDoc } = {
   },
   en: {
     title: "Holes Privacy Policy",
-    intro: `Effective date: ${HOLES_POLICY_DATE.en}. This policy explains what data the Holes mobile game ("the App"), developed by Yozapps, processes and why.`,
+    intro: `Effective date: ${HOLES_POLICY_DATE.en}. This policy explains what data the Holes mobile game ("the App"), developed by Ozapp Studio, processes and why.`,
     sections: [
       {
         h: "Summary",
@@ -110,7 +110,7 @@ export const holesPrivacy: { tr: LegalDoc; en: LegalDoc } = {
       {
         h: "Who we are",
         p: [
-          `The App is developed and published by Yozapps (ozappstudio.com), an independent mobile app studio, which is the data controller for the data described in this policy. Contact: ${mail}`,
+          `The App is developed and published by Ozapp Studio (ozappstudio.com), an independent mobile app studio, which is the data controller for the data described in this policy. Contact: ${mail}`,
         ],
       },
       {

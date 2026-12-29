@@ -7,7 +7,7 @@ import { oneTapJumpConfig } from "@/lib/showcase-configs";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "One Tap Jump — Tap · Hold · Leap | Yozapps",
+  title: "One Tap Jump — Tap · Hold · Leap | Ozapp Studio",
   description:
     "One Tap Jump: tek dokunuşla oynanan dikey tırmanış oyunu. Basılı tut, nişan al, zıpla; perfect'leri zincirle. App Store'da çok yakında.",
 };

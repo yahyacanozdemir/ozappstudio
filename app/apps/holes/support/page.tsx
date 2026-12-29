@@ -5,7 +5,7 @@ import LegalPage from "@/components/LegalPage";
 import { holesSupport } from "@/lib/holes-legal";
 
 export const metadata: Metadata = {
-  title: "Holes — Support | Yozapps",
+  title: "Holes — Support | Ozapp Studio",
   description: "Holes destek ve sık sorulan sorular / Holes support and FAQ.",
 };
 

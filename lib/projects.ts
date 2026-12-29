@@ -15,6 +15,16 @@ export interface Project {
 export const projects: Project[] = [
   {
     year: 2026,
+    name: "Sillionaire City",
+    tr: "Ada ada büyüyen bir şehir kurma oyunu: 200'den fazla yapı, 35 harika, 21 ada ve 20 köprü. Kiracını seç, kiranı topla, 10 danışmanla imparatorluğunu yönet. App Store'da yayına hazırlanıyor.",
+    en: "A city builder that grows island by island: 200+ buildings, 35 wonders, 21 islands and 20 bridges. Choose tenants, collect rent and run your empire with 10 advisors. Preparing for its App Store release.",
+    tech: ["iOS", "Godot", "Swift", "Firebase"],
+    url: "/apps/sillionairecity",
+    store: true,
+    flagship: true,
+  },
+  {
+    year: 2026,
     name: "Type to Boom",
     tr: "Her doğru kelimenin patladığı 3D kelime oyunu: harfleri yaz, çatlat, patlat. 250 bölüm, 8 dil ve dünya sıralamalı sonsuz mod. App Store'da yayına hazırlanıyor.",
     en: "A 3D word game where every correct word explodes: type, crack, boom. 250 levels, 8 languages and an endless mode with a world ranking. Preparing for its App Store release.",

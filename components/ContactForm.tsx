@@ -31,7 +31,7 @@ export default function ContactForm() {
           name: data.get("name"),
           email: data.get("email"),
           message: data.get("message"),
-          _subject: "ozappstudio.com — yeni mesaj",
+          _subject: "Ozapp Studio — yeni mesaj",
           _template: "table",
           _captcha: "false",
         }),

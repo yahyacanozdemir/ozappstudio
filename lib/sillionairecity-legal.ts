@@ -1,14 +1,15 @@
 import { SUPPORT_EMAIL, type LegalDoc } from "@/lib/legal";
 
 const mail = SUPPORT_EMAIL;
-const date = { tr: "26 Aralık 2026", en: "December 26, 2026" };
+const date = { tr: "28 Aralık 2026", en: "December 28, 2026" };
 
 // ---------------------------------------------------------------------------
 // Sillionaire City metinleri, oyundaki gerçek veri akışına göre yazıldı
 // (billionarie-city/native/ios/Sources/Kit.swift, scripts/core/remote.gd):
-// Firebase Analytics, Crashlytics, Remote Config, Cloud Messaging ve RevenueCat.
-// Hesap, sıralama, sohbet, reklam ve IDFA yoktur; şehir yalnızca cihazda durur,
-// komşu şehirler oyunun kendi hazır şehirleridir. Oyuna yeni bir SDK ya da
+// Firebase Analytics, Crashlytics, Remote Config, Cloud Messaging, Authentication,
+// Firestore, App Check, RevenueCat ve AdMob (yalnızca oyuncu isteyince, kişisel olmayan).
+// Sıralama, sohbet ve IDFA yoktur; şehir cihazda durur, oyuncu isterse kullanıcı
+// adıyla çevrimiçi kaydeder. Oyuna yeni bir SDK ya da
 // çevrimiçi özellik eklenirse bu metni ve App Store "App Privacy" beyanını
 // birlikte güncelle.
 // ---------------------------------------------------------------------------
@@ -16,14 +17,14 @@ const date = { tr: "26 Aralık 2026", en: "December 26, 2026" };
 export const sillionaireCityPrivacy: { tr: LegalDoc; en: LegalDoc } = {
   tr: {
     title: "Sillionaire City Gizlilik Politikası",
-    intro: `Yürürlük tarihi: ${date.tr}. Bu politika, Yozapps tarafından geliştirilen Sillionaire City mobil oyununun ("Uygulama") hangi verileri neden işlediğini açıklar.`,
+    intro: `Yürürlük tarihi: ${date.tr}. Bu politika, Ozapp Studio tarafından geliştirilen Sillionaire City mobil oyununun ("Uygulama") hangi verileri neden işlediğini açıklar.`,
     sections: [
       {
         h: "Özet",
         li: [
-          "Hesap oluşturmanız gerekmez; adınızı, e-postanızı veya telefon numaranızı istemeyiz.",
-          "Şehriniz ve ayarlarınız cihazınızda saklanır; bize gönderilmez.",
-          "Uygulamada reklam yoktur. Cihaz reklam kimliğini (IDFA) kullanmayız ve sizi başka uygulama veya sitelerde takip etmeyiz.",
+          "Oynamak için hesap gerekmez; gerçek adınızı, e-postanızı veya telefon numaranızı istemeyiz.",
+          "Şehriniz ve ayarlarınız cihazınızda saklanır. Yalnızca siz isterseniz, seçtiğiniz kullanıcı adıyla çevrimiçi kaydedilir.",
+          "Reklam yalnızca siz oyun içi ödül için izlemeyi seçince gösterilir ve kişiselleştirilmez. Cihaz reklam kimliğini (IDFA) istemeyiz ve sizi başka uygulama veya sitelerde takip etmeyiz.",
           "Oyunu geliştirmek için anonim kullanım ve çökme verileri işleriz.",
           "Ödemeleri Apple işler; kart bilgilerinizi hiçbir zaman görmeyiz.",
           "Verilerinizi satmayız ve veri simsarlarıyla paylaşmayız.",
@@ -32,14 +33,22 @@ export const sillionaireCityPrivacy: { tr: LegalDoc; en: LegalDoc } = {
       {
         h: "Biz kimiz?",
         p: [
-          `Uygulama, bağımsız bir mobil uygulama stüdyosu olan Yozapps (ozappstudio.com) tarafından geliştirilir ve yayımlanır; bu politikada anlatılan verilerin sorumlusu Yozapps'tir. İletişim: ${mail}`,
+          `Uygulama, bağımsız bir mobil uygulama stüdyosu olan Ozapp Studio (ozappstudio.com) tarafından geliştirilir ve yayımlanır; bu politikada anlatılan verilerin sorumlusu Ozapp Studio'dur. İletişim: ${mail}`,
         ],
       },
       {
         h: "Cihazınızda saklanan veriler",
         p: [
           "Şehriniz, şehrinize verdiğiniz ad, paranız, altınınız, görevleriniz ve dil, ses, titreşim, bildirim tercihleriniz cihazınızda saklanır. Uygulamayı silerseniz bunlar da silinir. Cihaz yedeklemeniz (örneğin iCloud Yedekleme) açıksa Apple bu dosyaları yedeğinize dahil edebilir.",
-          "Oyundaki komşu şehirler Uygulama ile gelen hazır şehirlerdir; başka oyuncular şehrinizi görmez.",
+          "Çevrimiçi kaydetmediğiniz sürece başka oyuncular şehrinizi görmez.",
+        ],
+      },
+      {
+        h: "Çevrimiçi şehir (isteğe bağlı)",
+        p: [
+          "Kullanıcı adı alırsanız kullanıcı adınız, şehrinizin görünümü (yapılar, yollar, adalar), seviyeniz, paranız, altınınız, nüfusunuz, yapı sayınız ile açılış ve son giriş tarihleriniz Google Firebase'de saklanır. Kullanıcı adınızı bilen oyuncular şehrinizi arayıp gezebilir.",
+          "Şehrinize verdiğiniz ad ve satın alma kayıtlarınız şifreli saklanır, diğer oyunculara gösterilmez. Şifrenizi Google Firebase Authentication tutar; veritabanımıza yazılmaz. Bir oyuncuyu şikayet ederseniz şikayetiniz inceleme için saklanır.",
+          "Kullanıcı adı olarak gerçek adınızı kullanmamanızı öneririz. Çevrimiçi şehrinizi oyundan istediğiniz an silebilirsiniz.",
         ],
       },
       {
@@ -49,6 +58,8 @@ export const sillionaireCityPrivacy: { tr: LegalDoc; en: LegalDoc } = {
           "Google Firebase Crashlytics: çökme ve hata raporları, hatadan önceki oyun adımları, cihaz ve sürüm bilgisi, rastgele bir kurulum kimliği. Amaç: hataları bulup düzeltmek.",
           "Google Firebase Remote Config ve Installations: oyun ayarlarını uzaktan güncellemek ve zorunlu güncellemeleri bildirmek için kullanılan bir kurulum kimliği.",
           "Google Firebase Cloud Messaging: bildirimlere izin verirseniz, bildirimleri ulaştırmak için bir cihaz bildirim anahtarı ve oyun diliniz.",
+          "Google Firebase Authentication, Cloud Firestore ve App Check: çevrimiçi şehri seçerseniz rastgele bir hesap kimliği, yukarıdaki şehir bilgileri ve isteğin gerçekten oyundan geldiğini gösteren bir cihaz doğrulaması.",
+          "Google AdMob: reklam izlemeyi seçerseniz cihaz bilgisi, IP adresi ve reklam etkileşimleri. Reklamlar kişiselleştirilmemiş olarak istenir. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklam onayınız Google'ın onay penceresiyle alınır.",
           "RevenueCat: uygulama içi satın alımları doğrulamak ve geri yüklemek için anonim bir kullanıcı kimliği ve satın alma geçmişi (ürün, tarih, fiyat). Ödemeyi Apple işler.",
         ],
         p: [
@@ -58,7 +69,8 @@ export const sillionaireCityPrivacy: { tr: LegalDoc; en: LegalDoc } = {
       {
         h: "Hukuki sebepler",
         li: [
-          "Bildirimler: izniniz. Dilediğiniz an geri alabilirsiniz.",
+          "Bildirimler ve onay istenen ülkelerde reklamlar: izniniz. Dilediğiniz an geri alabilirsiniz.",
+          "Çevrimiçi şehir: istediğiniz hizmeti sunmak.",
           "Kullanım ölçümü ve çökme raporları: oyunu iyileştirme ve güvenli çalıştırma konusundaki meşru menfaatimiz.",
           "Satın alma doğrulama ve geri yükleme: istediğiniz hizmeti sunmak, yani sizinle aramızdaki sözleşmenin ifası.",
         ],
@@ -66,8 +78,9 @@ export const sillionaireCityPrivacy: { tr: LegalDoc; en: LegalDoc } = {
       {
         h: "Seçenekleriniz",
         li: [
+          "Reklam izlemek zorunda değilsiniz. Reklam onayı istenen ülkelerde kararınızı Uygulamanın Ayarlar › Reklam Tercihleri bölümünden değiştirebilirsiniz.",
           "Bildirimleri Uygulamanın Ayarlar ekranından ya da iOS Ayarlar › Bildirimler bölümünden kapatabilirsiniz.",
-          "Uygulamayı sildiğinizde cihazdaki şehriniz silinir ve bu kuruluma ait rastgele kimlikler artık kullanılmaz. Şehrinizi saklamak isterseniz silmeden önce cihazınızı yedekleyin.",
+          "Uygulamayı sildiğinizde cihazdaki şehriniz silinir; çevrimiçi kaydettiyseniz çevrimiçi kopya kalır. Onu da silmek için Uygulamayı kaldırmadan önce oyundan çevrimiçi şehrinizi silin ya da bize yazın.",
         ],
       },
       {
@@ -99,14 +112,14 @@ export const sillionaireCityPrivacy: { tr: LegalDoc; en: LegalDoc } = {
   },
   en: {
     title: "Sillionaire City Privacy Policy",
-    intro: `Effective date: ${date.en}. This policy explains what data the Sillionaire City mobile game ("the App"), developed by Yozapps, processes and why.`,
+    intro: `Effective date: ${date.en}. This policy explains what data the Sillionaire City mobile game ("the App"), developed by Ozapp Studio, processes and why.`,
     sections: [
       {
         h: "Summary",
         li: [
-          "No account is required; we never ask for your name, email or phone number.",
-          "Your city and settings are stored on your device and are not sent to us.",
-          "The App has no ads. We do not use your device's advertising identifier (IDFA) and do not track you across other apps or websites.",
+          "No account is required to play; we never ask for your real name, email or phone number.",
+          "Your city and settings are stored on your device. They are saved online, under a username you choose, only if you want to.",
+          "Ads are shown only when you choose to watch one for an in-game reward, and they are not personalized. We do not ask for your device's advertising identifier (IDFA) and do not track you across other apps or websites.",
           "We process anonymous usage and crash data to improve the game.",
           "Payments are processed by Apple; we never see your card details.",
           "We do not sell your data or share it with data brokers.",
@@ -115,14 +128,22 @@ export const sillionaireCityPrivacy: { tr: LegalDoc; en: LegalDoc } = {
       {
         h: "Who we are",
         p: [
-          `The App is developed and published by Yozapps (ozappstudio.com), an independent mobile app studio, which is the data controller for the data described in this policy. Contact: ${mail}`,
+          `The App is developed and published by Ozapp Studio (ozappstudio.com), an independent mobile app studio, which is the data controller for the data described in this policy. Contact: ${mail}`,
         ],
       },
       {
         h: "Data stored on your device",
         p: [
           "Your city, the name you give it, your cash, gold and missions, and your language, sound, haptics and notification preferences are stored on your device. They are deleted when you delete the App. If your device backup (for example iCloud Backup) is on, Apple may include these files in your backup.",
-          "The neighbouring cities in the game are ready-made cities that come with the App; other players cannot see your city.",
+          "Other players cannot see your city unless you save it online.",
+        ],
+      },
+      {
+        h: "Online city (optional)",
+        p: [
+          "If you take a username, your username, the look of your city (buildings, roads, islands), your level, cash, gold, population, number of buildings, and your start and last visit dates are stored in Google Firebase. Players who know your username can look up and visit your city.",
+          "The name you give your city and your purchase records are stored encrypted and are not shown to other players. Your password is kept by Google Firebase Authentication and is not written to our database. If you report a player, your report is kept for review.",
+          "We recommend not using your real name as a username. You can delete your online city from the game at any time.",
         ],
       },
       {
@@ -132,6 +153,8 @@ export const sillionaireCityPrivacy: { tr: LegalDoc; en: LegalDoc } = {
           "Google Firebase Crashlytics: crash and error reports, the in-game steps before an error, device and version information, and a random installation identifier. Purpose: finding and fixing bugs.",
           "Google Firebase Remote Config and Installations: an installation identifier used to update game settings remotely and announce required updates.",
           "Google Firebase Cloud Messaging: if you allow notifications, a device push token and your game language, used to deliver them.",
+          "Google Firebase Authentication, Cloud Firestore and App Check: if you choose the online city, a random account identifier, the city information above, and a device check showing that requests really come from the game.",
+          "Google AdMob: if you choose to watch an ad, device information, IP address and ad interactions. Ads are requested as non-personalized. In the European Economic Area, the UK and Switzerland your ad consent is collected through Google's consent form.",
           "RevenueCat: an anonymous user identifier and purchase history (product, date, price) to validate and restore in-app purchases. Payments are processed by Apple.",
         ],
         p: [
@@ -141,7 +164,8 @@ export const sillionaireCityPrivacy: { tr: LegalDoc; en: LegalDoc } = {
       {
         h: "Legal bases",
         li: [
-          "Notifications: your consent. You can withdraw it at any time.",
+          "Notifications, and ads in countries where consent is required: your consent. You can withdraw it at any time.",
+          "Online city: providing the service you request.",
           "Usage measurement and crash reports: our legitimate interest in improving the game and keeping it running safely.",
           "Purchase validation and restoring purchases: providing the service you request, i.e. performance of our contract with you.",
         ],
@@ -149,8 +173,9 @@ export const sillionaireCityPrivacy: { tr: LegalDoc; en: LegalDoc } = {
       {
         h: "Your choices",
         li: [
+          "You never have to watch an ad. In countries where ad consent is required, you can change your decision in the App under Settings › Ad Choices.",
           "You can turn off notifications on the App's Settings screen or in iOS Settings › Notifications.",
-          "Deleting the App deletes your city from the device, and the random identifiers of that installation are no longer used. If you want to keep your city, back up your device before deleting.",
+          "Deleting the App deletes your city from the device; if you saved it online, the online copy remains. To remove that too, delete your online city in the game before removing the App, or write to us.",
         ],
       },
       {
@@ -185,7 +210,7 @@ export const sillionaireCityPrivacy: { tr: LegalDoc; en: LegalDoc } = {
 export const sillionaireCityTerms: { tr: LegalDoc; en: LegalDoc } = {
   tr: {
     title: "Sillionaire City Kullanım Koşulları",
-    intro: `Yürürlük tarihi: ${date.tr}. Bu koşullar, Yozapps tarafından geliştirilen Sillionaire City mobil oyununu ("Uygulama") kullanımınız için geçerlidir. Uygulamayı kullanarak bu koşulları kabul edersiniz.`,
+    intro: `Yürürlük tarihi: ${date.tr}. Bu koşullar, Ozapp Studio tarafından geliştirilen Sillionaire City mobil oyununu ("Uygulama") kullanımınız için geçerlidir. Uygulamayı kullanarak bu koşulları kabul edersiniz.`,
     sections: [
       {
         h: "Lisans",
@@ -224,7 +249,7 @@ export const sillionaireCityTerms: { tr: LegalDoc; en: LegalDoc } = {
       {
         h: "Fikri haklar",
         p: [
-          "Uygulamanın adı, görselleri, metinleri ve kodu Yozapps'e veya lisans verenlerine aittir. Oyundaki kişiler, kurumlar ve şehirler kurgusaldır.",
+          "Uygulamanın adı, görselleri, metinleri ve kodu Ozapp Studio'ya veya lisans verenlerine aittir. Oyundaki kişiler, kurumlar ve şehirler kurgusaldır.",
         ],
       },
       {
@@ -243,7 +268,7 @@ export const sillionaireCityTerms: { tr: LegalDoc; en: LegalDoc } = {
   },
   en: {
     title: "Sillionaire City Terms of Use",
-    intro: `Effective date: ${date.en}. These terms apply to your use of the Sillionaire City mobile game ("the App"), developed by Yozapps. By using the App you accept these terms.`,
+    intro: `Effective date: ${date.en}. These terms apply to your use of the Sillionaire City mobile game ("the App"), developed by Ozapp Studio. By using the App you accept these terms.`,
     sections: [
       {
         h: "License",
@@ -282,7 +307,7 @@ export const sillionaireCityTerms: { tr: LegalDoc; en: LegalDoc } = {
       {
         h: "Intellectual property",
         p: [
-          "The App's name, artwork, texts and code belong to Yozapps or its licensors. The people, companies and cities in the game are fictional.",
+          "The App's name, artwork, texts and code belong to Ozapp Studio or its licensors. The people, companies and cities in the game are fictional.",
         ],
       },
       {

@@ -6,8 +6,8 @@ import ContactForm from "@/components/ContactForm";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "İletişim — Yozapps",
-  description: "Yozapps ile iletişime geçin.",
+  title: "İletişim — Ozapp Studio",
+  description: "Ozapp Studio ile iletişime geçin.",
 };
 
 export default function ContactPage() {

@@ -5,7 +5,7 @@ import LegalPage from "@/components/LegalPage";
 import { oneTapJumpSupport } from "@/lib/onetapjump-legal";
 
 export const metadata: Metadata = {
-  title: "One Tap Jump — Support | Yozapps",
+  title: "One Tap Jump — Support | Ozapp Studio",
   description: "One Tap Jump destek ve sık sorulan sorular / One Tap Jump support and FAQ.",
 };
 

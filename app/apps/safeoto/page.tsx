@@ -6,7 +6,7 @@ import DetailNav from "@/components/DetailNav";
 import { safeotoConfig } from "@/lib/showcase-configs";
 
 export const metadata: Metadata = {
-  title: "Safe Oto — Güvenli · Hızlı · Kolay | Yozapps",
+  title: "Safe Oto — Güvenli · Hızlı · Kolay | Ozapp Studio",
   description:
     "Safe Oto: kurumsal ikinci el otomobil ilanlarını tek platformda toplayan karşılaştırma uygulaması. App Store'da yayında.",
 };

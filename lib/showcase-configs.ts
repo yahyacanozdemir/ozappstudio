@@ -1,4 +1,5 @@
 import type { ShowcaseConfig } from "@/components/AppShowcase";
+import { STORE_LIVE, STORE_URL } from "@/lib/sillionairecity";
 
 export const holesConfig: ShowcaseConfig = {
   id: "holes",
@@ -96,6 +97,32 @@ export const typeToBoomConfig: ShowcaseConfig = {
     { v: 2, s: "", labelKey: "typetoboom.stat3" },
     { v: 15, s: "", labelKey: "typetoboom.stat4" },
   ],
+};
+
+export const sillionaireCityConfig: ShowcaseConfig = {
+  id: "sillionairecity",
+  prefix: "sillionairecity",
+  letters: "SILLIONAIRE|CITY",
+  icon: "/sillionairecity/icon.png",
+  introPhone: "/sillionairecity/{lang}/screen-1.jpg",
+  featureImages: [
+    "/sillionairecity/{lang}/screen-3.jpg",
+    "/sillionairecity/{lang}/screen-7.jpg",
+    "/sillionairecity/{lang}/screen-6.jpg",
+    "/sillionairecity/{lang}/screen-9.jpg",
+  ],
+  gallery: Array.from({ length: 10 }, (_, i) => `/sillionairecity/{lang}/screen-${i + 1}.jpg`),
+  keywords: [
+    "city builder", "tycoon", "islands", "bridges", "skyline", "wonders",
+    "rent", "advisors", "offline", "millionaire", "billionaire", "sillionaire",
+  ],
+  stats: [
+    { v: 200, s: "+", labelKey: "sillionairecity.stat1" },
+    { v: 21, s: "", labelKey: "sillionairecity.stat2" },
+    { v: 35, s: "", labelKey: "sillionairecity.stat3" },
+    { v: 58, s: "", labelKey: "sillionairecity.stat4" },
+  ],
+  storeUrl: STORE_LIVE ? STORE_URL : undefined,
 };
 
 export const safeotoConfig: ShowcaseConfig = {

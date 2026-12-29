@@ -5,7 +5,7 @@ import LegalPage from "@/components/LegalPage";
 import { typeToBoomSupport } from "@/lib/typetoboom-legal";
 
 export const metadata: Metadata = {
-  title: "Type to Boom — Support | Yozapps",
+  title: "Type to Boom — Support | Ozapp Studio",
   description: "Type to Boom destek ve sık sorulan sorular / Type to Boom support and FAQ.",
 };
 

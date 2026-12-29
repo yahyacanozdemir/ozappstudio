@@ -12,7 +12,7 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row items-center justify-between gap-5">
           <div className="text-center sm:text-left">
             <Link href="/" className="font-display text-lg font-bold">
-              <span className="text-gradient">Yoz</span>apps
+              <span className="text-gradient">Oz</span>app Studio
             </Link>
             <p className="mt-1 text-sm text-fg-muted">{t("slogan")}</p>
           </div>
@@ -26,7 +26,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-8 pt-6 border-t border-border-c text-center text-xs text-fg-muted">
-          © {new Date().getFullYear()} Yozapps
+          © {new Date().getFullYear()} Ozapp Studio
         </div>
       </div>
     </footer>

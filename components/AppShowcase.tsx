@@ -11,10 +11,11 @@ gsap.registerPlugin(ScrollTrigger);
 
 export interface ShowcaseConfig {
   id: string;
-  prefix: "holes" | "safeoto" | "onetapjump" | "typetoboom";
+  prefix: "holes" | "safeoto" | "onetapjump" | "typetoboom" | "sillionairecity";
   /** Pinli girişte harf harf açılan isim. "|" satır sonu demek (ör. "ONE TAP|JUMP"). */
   letters: string;
   icon: string;
+  /** Görsel yollarındaki "{lang}" seçili dile (tr/en) çevrilir. */
   introPhone: string;
   featureImages: [string, string, string, string];
   gallery: string[];
@@ -51,7 +52,8 @@ function Counter({ to, suffix = "" }: { to: number; suffix?: string }) {
 }
 
 export default function AppShowcase({ config }: { config: ShowcaseConfig }) {
-  const { t } = useLang();
+  const { t, lang } = useLang();
+  const shot = (src: string) => src.replace("{lang}", lang);
   const root = useRef<HTMLDivElement>(null);
   const p = config.prefix;
   const [showHint, setShowHint] = useState(false);
@@ -381,7 +383,7 @@ export default function AppShowcase({ config }: { config: ShowcaseConfig }) {
   const wordmarkText = wordmarkLines.join(" ");
 
   const features = config.featureImages.map((img, i) => ({
-    img,
+    img: shot(img),
     title: t(`${p}.f${i + 1}.title` as DictKey),
     desc: t(`${p}.f${i + 1}.desc` as DictKey),
   }));
@@ -447,7 +449,7 @@ export default function AppShowcase({ config }: { config: ShowcaseConfig }) {
 
         <div className="app-hero-phone relative z-10 mt-8 w-[210px] sm:w-[250px]">
           <Image
-            src={config.introPhone}
+            src={shot(config.introPhone)}
             alt={wordmarkText}
             width={760}
             height={1650}
@@ -475,7 +477,7 @@ export default function AppShowcase({ config }: { config: ShowcaseConfig }) {
       <section className="mx-auto max-w-6xl px-4 space-y-28 sm:space-y-40 pb-32">
         {features.map((f, i) => (
           <div
-            key={f.title}
+            key={i}
             className={`feature-row grid items-center gap-10 sm:gap-16 md:grid-cols-2 ${
               i % 2 === 1 ? "md:[&>*:first-child]:order-2" : ""
             }`}
@@ -518,13 +520,13 @@ export default function AppShowcase({ config }: { config: ShowcaseConfig }) {
         <div className="gallery-track absolute top-[54%] -translate-y-1/2 flex gap-8 sm:gap-12 pl-[12vw] pr-[30vw] pt-16 will-change-transform">
           {config.gallery.map((src, i) => (
             <motion.div
-              key={src}
+              key={i}
               whileHover={{ scale: 1.04, rotate: 0, y: -10 }}
               transition={{ type: "spring", stiffness: 250, damping: 18 }}
               className="gallery-card shrink-0 w-[clamp(170px,30vh,290px)]"
             >
               <Image
-                src={src}
+                src={shot(src)}
                 alt={`${wordmarkText} screenshot ${i + 1}`}
                 width={760}
                 height={1650}

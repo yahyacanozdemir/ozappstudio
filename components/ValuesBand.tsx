@@ -4,9 +4,9 @@ import { motion } from "framer-motion";
 import { useLang, type DictKey } from "@/lib/i18n";
 
 const VALUES: { letter: string; tKey: DictKey; dKey: DictKey }[] = [
-  { letter: "Y", tKey: "values.y.t", dKey: "values.y.d" },
   { letter: "O", tKey: "values.o.t", dKey: "values.o.d" },
   { letter: "Z", tKey: "values.z.t", dKey: "values.z.d" },
+  { letter: "+", tKey: "values.y.t", dKey: "values.y.d" },
 ];
 
 export default function ValuesBand() {

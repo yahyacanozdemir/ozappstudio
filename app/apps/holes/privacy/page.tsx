@@ -5,7 +5,7 @@ import LegalPage from "@/components/LegalPage";
 import { holesPrivacy } from "@/lib/holes-legal";
 
 export const metadata: Metadata = {
-  title: "Holes — Privacy Policy | Yozapps",
+  title: "Holes — Privacy Policy | Ozapp Studio",
   description: "Holes gizlilik politikası / Holes privacy policy.",
 };
 
